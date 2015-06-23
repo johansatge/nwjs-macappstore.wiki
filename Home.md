@@ -1,0 +1,8 @@
+1. [Important informations](#important-informations)
+2. [Packaging your app](#packaging-your-app)
+3. [Installing your app icon](#installing-your-app-icon)
+4. [Configuring the plist file](#configuring-the-plist-file)
+5. [Signing the app](#signing-the-app)
+6. [Uploading the app](#uploading-the-app)
+7. [Submitting the app for validation](#submitting-the-app-for-validation)
+8. [Thanks](#thanks)
