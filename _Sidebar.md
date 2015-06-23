@@ -13,5 +13,6 @@
 
 ## Distributing
 
+* [[Uploading the binary]]
 * [[Publishing your app]]
 * [[Thoughts on MAS validation]]
