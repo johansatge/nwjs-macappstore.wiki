@@ -1,0 +1,83 @@
+*Prior to signing your app, you have to request and install certificates from the Apple Member Center. To do so, you can follow [this guide](CERTIFICATES.md).*
+
+### Configuring the permissions
+
+Due to the `NW.js` structure, we have to sign the four following apps:
+
+* `yourapp.app/Contents/Frameworks/nwjs Helper.app`
+* `yourapp.app/Contents/Frameworks/nwjs Helper EH.app`
+* `yourapp.app/Contents/Frameworks/nwjs Helper NP.app`
+* `yourapp.app`
+
+To do so, we use two entitlement files ([more informations](https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/EntitlementKeyReference/Chapters/AboutEntitlements.html)).
+
+The child entitlements will be applied on the three helpers, and basically say that they inherit from the parent.
+
+It looks like this:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<key>com.apple.security.inherit</key>
+	<true/>
+</dict>
+</plist>
+```
+
+The parent entitlements will be applied on the main app, and lists what the app is allowed to do.
+
+It looks like this:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+</dict>
+</plist>
+```
+
+You have to add rules in this one to suit your app needs. For instance, if you want your app to connect to the internet, you will have to add:
+
+```xml
+<key>com.apple.security.network.client</key>
+<true/>
+```
+
+Or, if you want to read and write files, once they have been selected by the user (through a file dialog, for instance):
+
+```xml
+<key>com.apple.security.files.user-selected.read-write</key>
+<true/>
+```
+
+Complete list of rules is available [here](https://developer.apple.com/library/ios/documentation/Miscellaneous/Reference/EntitlementKeyReference/Chapters/EnablingAppSandbox.html).
+
+### Signing commands
+
+We assume that you have saved both files as `child.plist` and `parent.plist`.
+
+You can now run the signing commands:
+
+```bash
+
+export IDENTITY=LK12345678 # Update with your identity (saved when generating the certificates)
+export BUNDLE_ID=com.yourcompanyname.yourappname
+export PARENT_PLIST=/path/to/parent.plist
+export CHILD_PLIST=/path/to/child.plist
+export APP_PATH=/path/to/yourapp.app
+
+codesign --deep -s IDENTITY -i BUNDLE_ID --entitlements CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper.app"
+
+codesign --deep -s IDENTITY -i BUNDLE_ID --entitlements CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper EH.app"
+
+codesign --deep -s IDENTITY -i BUNDLE_ID --entitlements CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper NP.app"
+
+codesign --deep -s IDENTITY -i BUNDLE_ID --entitlements PARENT_PLIST APP_PATH
+```
