@@ -1,8 +1,8 @@
 ## First steps
 
 * [[Initial requirements]]
-* [[Registering your app on the MAS]]
 * [[Requesting certificates]]
+* [[Registering your app on the MAS]]
 
 ## Packaging
 
