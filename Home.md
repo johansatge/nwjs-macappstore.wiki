@@ -1,6 +1,6 @@
 ## Publishing NW.js apps on the Mac App Store: a detailed guide
 
-![Icon](icon.jpg)
+![Capture](/johansatge/nwjs-macappstore/blob/master/icon.jpg)
 
 Use the sidebar to navigate through the guide.
 
