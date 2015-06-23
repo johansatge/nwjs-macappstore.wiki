@@ -1,0 +1,35 @@
+The custom `nwjs.app` application you need to use can be downloaded on the alexeyst's [node-webkit-macappstore](https://github.com/alexeyst/node-webkit-macappstore) repository.
+
+You have to get the `nwjs.app` file (or `node-webkit.app`, depending on the version you want to use).
+
+### Standard packaging
+
+Package your app by following the regular procedure (if you don't know how to do it, check the [official documentation page](https://github.com/nwjs/nw.js/wiki/How-to-package-and-distribute-your-apps)).
+
+Roughly, you have to:
+
+* Rename your app root directory (the one containing the `package.json` file) to `app.nw`
+* Move this directory to `nwjs.app/Contents/Resources`
+* Rename the app to what you want - let's assume it is `yourapp.app`
+
+### Additional steps
+
+To ensure proper validation, you have to check thoses steps:
+
+Delete the FFMPEG library:
+
+```bash
+rm yourapp.app/Contents/Frameworks/nwjs Framework.framework/Libraries/ffmpegsumo.so
+```
+
+Delete `.DS_Store` files that may have been generated when you were working on your app:
+
+```bash
+cd yourapp.app && find . -name "*.DS_Store" -type f -delete
+```
+
+Remove the `crash_inspector` file, if it exists in your app:
+
+```bash
+rm yourapp.app/Contents/Frameworks/crash_inspector
+```
