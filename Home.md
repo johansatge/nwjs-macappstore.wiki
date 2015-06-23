@@ -1,14 +1,6 @@
 # Publishing NW.js apps on the Mac App Store: a detailed guide
 
-## Requirements
-
-@todo xcode, app dev account...
-
-*This guide assumes you have an active developer account. If this is not the case, you can visit the [Apple Developer Program](https://developer.apple.com/programs/) page, and click on Enroll. Applying costs $100 per year.*
-
-
-
-## Important informations
+## Disclaimer
 
 Please be aware that **NW.js** currently does not officially supports publishing on the Mac App Store.
 
