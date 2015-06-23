@@ -1,6 +1,16 @@
 ## First steps
 
-* [[Initial requirements|Initial requirements]]
-* [[Creating your app on the MAS|Creating your app on the MAS]]
-* [[Requesting certificates|Requesting certificates to sign your app]]
+* [[Initial requirements]]
+* [[Creating your app on the MAS]]
+* [[Requesting certificates]]
 
+## Packaging
+
+* [[Packaging your app]]
+* [[Installing your app icon]]
+* [[Signing the app]]
+
+## Distributing
+
+* [[Uploading the app]]
+* [[Validation on the Mac App Store]]
