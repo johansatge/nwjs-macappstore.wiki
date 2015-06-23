@@ -13,5 +13,5 @@
 
 ## Distributing
 
-* [[Publishing]]
+* [[Publishing your app]]
 * [[Thoughts on MAS validation]]
