@@ -1,3 +1,5 @@
+## [[Home]]
+
 ## First steps
 
 * [[Initial requirements]]
