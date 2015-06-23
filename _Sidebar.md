@@ -13,5 +13,5 @@
 
 ## Distributing
 
-* [[Uploading the app]]
-* [[Validation on the Mac App Store]]
+* [[Publishing]]
+* [[Thoughts on MAS validation]]
