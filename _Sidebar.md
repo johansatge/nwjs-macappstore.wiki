@@ -8,6 +8,7 @@
 
 * [[Packaging your app]]
 * [[Installing your app icon]]
+* [[Configuring Info.plist]]
 * [[Signing the app]]
 
 ## Distributing
