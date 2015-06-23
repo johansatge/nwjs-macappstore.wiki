@@ -1,0 +1,23 @@
+### Creating a package
+
+To upload the app, you have to bundle it in a `.pkg` file.
+
+To do so, run the following command:
+
+```bash
+productbuild --component APP_PATH /Applications --sign IDENTITY /path/to/yourapp.pkg
+```
+
+### Uploading
+
+Open `/Applications/Xcode.app/Contents/Applications/Application Loader.app`, and choose *Deliver your app*:
+
+![Capture](screenshots/app_loader.jpg)
+
+In the file dialog, select your `.pkg` file. Then, check that the informations are correct:
+
+![Capture](screenshots/deliver_app.jpg)
+
+Click on *Next*.
+
+The loader will perform a first, automated validation (checking the app signature, the icon...), then it will start uploading it.
