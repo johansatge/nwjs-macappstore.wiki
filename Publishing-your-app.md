@@ -11,3 +11,5 @@ Prices are based on *levels*, that define a price for every country where the ap
 When publishing a new version, you only have to update the description field, and the build.
 
 (Other fields can also be updated, if needed.)
+
+You can also choose if you want a manuel or auto release (when choosing *auto*, the version will be published automatically on the MAS when validated.)
