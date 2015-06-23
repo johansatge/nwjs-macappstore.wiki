@@ -1,3 +1,5 @@
+# Publishing NW.js apps on the Mac App Store: a detailed guide
+
 ## Disclaimer
 
 Please be aware that **NW.js** currently does not officially supports publishing on the Mac App Store.
