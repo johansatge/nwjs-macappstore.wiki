@@ -1,5 +1,7 @@
 ## Publishing NW.js apps on the Mac App Store: a detailed guide
 
+![Icon](icon.jpg)
+
 Use the sidebar to navigate through the guide.
 
 Feel free to post comments and ideas in the [issues](https://github.com/johansatge/nwjs-macappstore/issues).
