@@ -21,3 +21,11 @@ In the file dialog, select your `.pkg` file. Then, check that the informations a
 Click on *Next*.
 
 The loader will perform a first, automated validation (checking the app signature, the icon...), then it will start uploading it.
+
+### Validating the package
+
+Go to iTunes Connect and open your app panel.
+
+In the *Build* section, you will be able to select the binary.
+
+*You may have to wait a few minutes when your package has been uploaded, before being able to select it.*
