@@ -1,7 +1,7 @@
 ## [[Home]]
 
 * [[Disclaimer]]
-* [[Published apps]]
+* [[Published apps]] (wip)
 
 ## First steps
 
