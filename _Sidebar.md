@@ -1,4 +1,4 @@
-## Requirements
+## First steps
 
 * [[Initial requirements|Initial requirements]]
 * [[Creating your app on the MAS|Creating your app on the MAS]]
