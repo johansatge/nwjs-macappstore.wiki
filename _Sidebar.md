@@ -1,6 +1,7 @@
 ## [[Home]]
 
 * [[Disclaimer]]
+* [[Published apps]]
 
 ## First steps
 
