@@ -12,4 +12,4 @@ When publishing a new version, you only have to update the description field, an
 
 (Other fields can also be updated, if needed.)
 
-You can also choose if you want a manuel or auto release (when choosing *auto*, the version will be published automatically on the MAS when validated.)
+You can also choose if you want a manual or auto release (when choosing *auto*, the version will be published automatically on the MAS when validated.)
