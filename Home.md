@@ -10,4 +10,4 @@ So to comply with the MAS rules, you will need to use a patched, custom binary i
 
 This binary has been tested and is used to run several applications on the MAS, but keep in mind that you may come across unexpected issues.
 
-If you want more informations, or compile the binary by yourself, you can check [this document](COMPILING.md).
+If you want more informations, or compile the binary by yourself, you can check [[this page|Compiling a custom binary]].
