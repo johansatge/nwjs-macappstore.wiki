@@ -1,6 +1,6 @@
 Validation is the main concern when developing an app for the Mac App Store.
 
-Here are a few thoughts about it.
+The validation steps are listed in the [official docs](https://developer.apple.com/library/ios/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Chapters/ChangingAppStatus.html).
 
 ## Before the validation
 
@@ -8,9 +8,26 @@ Here are a few thoughts about it.
 * Check the behavior of the app, and visual glitches
 * Explain and describe. There are fields in iTunes Connect to help the validation team, to describe the entitlements used, or to write comments; use them ! If you have an online manual, send them the link.
 * Use entitlements carefully, only select the ones that you really need
-* You have to wait four to seven days between your submission and the beginning on the validation ([Average App Store review times](http://appreviewtimes.com/))
+* Be sure that your app is suitable for the Store: [Common app rejections](https://developer.apple.com/app-store/review/rejections/)
 
-## When validating
-* When the validation process starts, you will be warned with an email
-* App rejection is not the end. There are two major scenarios:
-  * 
+## Average delays
+
+You have to wait 4-7 days between your submission and the beginning on the validation process ([Average App Store review times](http://appreviewtimes.com/)).
+
+If you need to publish an urgent fix, you can request an [expedited review](https://developer.apple.com/contact/app-store/?topic=expedite). The delay will then drop to 1-3 days.
+If you never used it and you have a good reason (like an app crash), it will be accepted.
+
+When the validation process starts, you will be warned with an email.
+
+## If your app is rejected
+
+The rejection reason will be explained in the Resolution Center (in iTunes Connect).
+
+There are two major scenarios:
+
+* The validation team pointed out a small bug. If it is easy to fix, do so. You can rebuild your app, submit the new build, and tell it's done on the Resolution Center. The validation will then continue within hours. Here are some cases:
+  * You forgot to remove an entitlement
+  * There is a typo
+  * They found a visual glitch
+  * They don't understand a feature (do not hesitate to explain how your app behaves when sending your answer, send screen captures, etc)
+* There is a major issue that needs more work; you can remove your build and cancel the validation process. But you will have to wait for an other week when you will resubmit your app.
