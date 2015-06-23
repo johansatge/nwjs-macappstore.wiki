@@ -1,5 +1,7 @@
 ## [[Home]]
 
+* [[Disclaimer]]
+
 ## First steps
 
 * [[Initial requirements]]
