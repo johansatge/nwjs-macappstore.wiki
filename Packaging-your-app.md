@@ -14,7 +14,7 @@ Roughly, you have to:
 
 ### Additional steps
 
-To ensure proper validation, you have to check thoses steps:
+To ensure proper validation, you have to check those steps:
 
 Delete the FFMPEG library:
 
