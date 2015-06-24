@@ -12,4 +12,4 @@ In the *My apps* panel, create a new app:
 
 ![Capture](screenshots/itunes_connect_create.jpg)
 
-This will create a new, empty app when you can fill all your data (screenshots, description, etc).
+This will create a new, empty app where you can fill all your data (screenshots, description, etc).
