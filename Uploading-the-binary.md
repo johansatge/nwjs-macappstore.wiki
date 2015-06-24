@@ -5,7 +5,10 @@ To upload the signed app, you have to bundle it in a `.pkg` file.
 To do so, run the following command:
 
 ```bash
-productbuild --component APP_PATH /Applications --sign IDENTITY /path/to/yourapp.pkg
+export IDENTITY=LK12345678
+export APP_DIR=/path/to/yourapp/
+export APP_NAME=yourapp
+cd $APP_DIR && productbuild --component "$APP_NAME.app" /Applications --sign $IDENTITY "$APP_NAME.pkg"
 ```
 
 ### Uploading
