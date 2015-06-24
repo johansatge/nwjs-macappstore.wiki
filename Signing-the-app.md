@@ -2,7 +2,7 @@
 
 ### Configuring the permissions
 
-Due to the `NW.js` structure, we have to sign the four following apps:
+Due to the `NW.js` app structure, we have to sign the four following apps:
 
 * `yourapp.app/Contents/Frameworks/nwjs Helper.app`
 * `yourapp.app/Contents/Frameworks/nwjs Helper EH.app`
