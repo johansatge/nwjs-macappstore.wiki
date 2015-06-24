@@ -7,7 +7,7 @@
 
 * [[Initial requirements]]
 * [[Requesting certificates]]
-* [[Registering your app on the MAS]]
+* [[Registering a new app on the MAS]]
 
 ## Packaging
 
