@@ -28,9 +28,7 @@ It looks like this:
 </plist>
 ```
 
-The parent entitlements will be applied on the main app, and lists what the app is allowed to do.
-
-It looks like this:
+The parent entitlements will be applied on the main app. It looks like this:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
