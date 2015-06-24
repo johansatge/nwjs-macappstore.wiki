@@ -9,7 +9,7 @@ Due to the `NW.js` app structure, we have to sign the four following apps:
 * `yourapp.app/Contents/Frameworks/nwjs Helper NP.app`
 * `yourapp.app`
 
-To do so, we use two entitlement files ([more informations](https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/EntitlementKeyReference/Chapters/AboutEntitlements.html)).
+To do so, we use two entitlement files ([more informations](https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/EntitlementKeyReference/Chapters/AboutEntitlements.html)). They describe what the application is allowed to do when sandboxed.
 
 The child entitlements will be applied on the three helpers, and basically say that they inherit from the parent.
 
