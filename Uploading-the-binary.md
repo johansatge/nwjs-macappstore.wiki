@@ -1,6 +1,6 @@
 ### Creating a package
 
-To upload the app, you have to bundle it in a `.pkg` file.
+To upload the signed app, you have to bundle it in a `.pkg` file.
 
 To do so, run the following command:
 
