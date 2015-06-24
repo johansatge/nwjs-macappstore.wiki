@@ -71,8 +71,9 @@ We assume that you have saved both files as `child.plist` and `parent.plist`.
 You can now run the signing commands:
 
 ```bash
-
-export IDENTITY=LK12345678 # Update with your identity (saved when generating the certificates)
+# Do not forget to update the above vars
+# IDENTITY is the string you have saved in the "Requesting certificates" step
+export IDENTITY=LK12345678 
 export BUNDLE_ID=com.yourcompanyname.yourappname
 export PARENT_PLIST=/path/to/parent.plist
 export CHILD_PLIST=/path/to/child.plist
