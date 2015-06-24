@@ -19,7 +19,7 @@ To ensure proper validation, you have to check those steps:
 Delete the FFMPEG library:
 
 ```bash
-rm yourapp.app/Contents/Frameworks/nwjs Framework.framework/Libraries/ffmpegsumo.so
+rm "yourapp.app/Contents/Frameworks/nwjs Framework.framework/Libraries/ffmpegsumo.so"
 ```
 
 Delete `.DS_Store` files that may have been generated when you were working on your app:
