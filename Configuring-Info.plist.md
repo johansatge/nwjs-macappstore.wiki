@@ -1,8 +1,8 @@
-The `Info.plist` file (located in `yourapp.app/Contents`) is used on OS X to display your app informations, and on the Mac App Store for identification purposes. You will need to update it.
+The `Info.plist` file (located in `YourApp.app/Contents`) is used on OS X to display your app informations, and on the Mac App Store for identification purposes. You will need to update it.
 
 You may start from this [sample file](Info.plist).
 
-You can override the existing file (`yourapp.app/Contents/Info.plist`), and update the following fields:
+You can override the existing file (`YourApp.app/Contents/Info.plist`), and update the following fields:
 
 | Field | Informations
 | --- | --- |

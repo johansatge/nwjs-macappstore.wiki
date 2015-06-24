@@ -4,10 +4,10 @@
 
 Due to the `NW.js` app structure, we have to sign the four following apps:
 
-* `yourapp.app/Contents/Frameworks/nwjs Helper.app`
-* `yourapp.app/Contents/Frameworks/nwjs Helper EH.app`
-* `yourapp.app/Contents/Frameworks/nwjs Helper NP.app`
-* `yourapp.app`
+* `YourApp.app/Contents/Frameworks/nwjs Helper.app`
+* `YourApp.app/Contents/Frameworks/nwjs Helper EH.app`
+* `YourApp.app/Contents/Frameworks/nwjs Helper NP.app`
+* `YourApp.app`
 
 To do so, we use two entitlement files ([more informations](https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/EntitlementKeyReference/Chapters/AboutEntitlements.html)). They describe what the application is allowed to do when sandboxed.
 
@@ -77,7 +77,7 @@ export IDENTITY=LK12345678
 export BUNDLE_ID=com.yourcompanyname.yourappname
 export PARENT_PLIST=/path/to/parent.plist
 export CHILD_PLIST=/path/to/child.plist
-export APP_PATH=/path/to/yourapp/yourapp.app
+export APP_PATH=/path/to/yourapp/YourApp.app
 
 codesign --deep -s $IDENTITY -i $BUNDLE_ID --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper.app"
 
