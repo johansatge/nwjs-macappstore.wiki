@@ -4,7 +4,7 @@ You have to get the `nwjs.app` file (or `node-webkit.app`, depending on the vers
 
 ### Standard packaging
 
-Package your app by following the regular procedure (if you don't know how to do it, check the [official documentation page](https://github.com/nwjs/nw.js/wiki/How-to-package-and-distribute-your-apps)).
+Package your app by following the regular NW.js procedure (if you don't know how to do it, check the [official documentation page](https://github.com/nwjs/nw.js/wiki/How-to-package-and-distribute-your-apps)).
 
 Roughly, you have to:
 
