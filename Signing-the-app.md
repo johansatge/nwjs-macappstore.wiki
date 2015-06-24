@@ -77,7 +77,7 @@ export IDENTITY=LK12345678
 export BUNDLE_ID=com.yourcompanyname.yourappname
 export PARENT_PLIST=/path/to/parent.plist
 export CHILD_PLIST=/path/to/child.plist
-export APP_PATH=/path/to/yourapp.app
+export APP_PATH=/path/to/yourapp/yourapp.app
 
 codesign --deep -s IDENTITY -i BUNDLE_ID --entitlements CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper.app"
 
