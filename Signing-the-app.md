@@ -55,6 +55,13 @@ Or, if you want to read and write files, once they have been selected by the use
 <true/>
 ```
 
+Or, if you want a read-only access to the `~/Movies` directory:
+
+```xml
+<key>com.apple.security.assets.movies.read-only</key>
+<true/>
+```
+
 Complete list of rules is available [here](https://developer.apple.com/library/ios/documentation/Miscellaneous/Reference/EntitlementKeyReference/Chapters/EnablingAppSandbox.html).
 
 ### Signing commands
