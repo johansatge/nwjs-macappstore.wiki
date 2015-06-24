@@ -8,7 +8,6 @@
 * [[Initial requirements]]
 * [[Requesting certificates]]
 * [[Registering a new app on the MAS]]
-* [[Getting the custom NW.js app]]
 
 ## Packaging
 
