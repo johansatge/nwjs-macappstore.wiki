@@ -2,7 +2,7 @@
 
 As said in the [[Disclaimer]], you have to use a custom version of `nwjs.app`.
 
-It can be downloaded on the alexeyst's [node-webkit-macappstore](https://github.com/johansatge/node-webkit-macappstore/tree/binary-0.12.2) repository ([direct link](https://github.com/johansatge/node-webkit-macappstore/archive/binary-0.12.2.zip)).
+It can be downloaded on the alexeyst's [node-webkit-macappstore](https://github.com/alexeyst/node-webkit-macappstore) repository ([direct link](https://github.com/alexeyst/node-webkit-macappstore/archive/master.zip)).
 
 ### Standard packaging
 
