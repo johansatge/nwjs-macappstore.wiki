@@ -14,6 +14,7 @@
 * [[Packaging your app]]
 * [[Installing your app icon]]
 * [[Configuring Info.plist]]
+* [[Configuring children apps]]
 * [[Signing the app]]
 
 ## Distributing
