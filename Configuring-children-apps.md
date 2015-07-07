@@ -1,4 +1,4 @@
-The `NW.js` default app uses three *children* apps to work, as listed below:
+`NW.js` uses three *children* apps to work on OSX, as listed below:
 
 * `YourApp.app/Contents/Frameworks/nwjs Helper.app`
 * `YourApp.app/Contents/Frameworks/nwjs Helper EH.app`
