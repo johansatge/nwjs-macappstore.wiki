@@ -2,7 +2,7 @@
 
 ### Configuring the permissions
 
-We have to sign the three helpers, and the main app:
+We have to sign the three helpers, and then the main app:
 
 * `YourApp.app/Contents/Frameworks/nwjs Helper.app`
 * `YourApp.app/Contents/Frameworks/nwjs Helper EH.app`
