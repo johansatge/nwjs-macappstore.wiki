@@ -74,16 +74,15 @@ You can now run the signing commands:
 # Do not forget to update the above vars
 # IDENTITY is the string you have saved in the "Requesting certificates" step
 export IDENTITY=LK12345678 
-export BUNDLE_ID=com.yourcompanyname.yourappname
 export PARENT_PLIST=/path/to/parent.plist
 export CHILD_PLIST=/path/to/child.plist
 export APP_PATH=/path/to/yourapp/YourApp.app
 
-codesign --deep -s $IDENTITY -i $BUNDLE_ID".helper" --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper.app"
+codesign --deep -s $IDENTITY --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper.app"
 
-codesign --deep -s $IDENTITY -i $BUNDLE_ID".helper.EH" --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper EH.app"
+codesign --deep -s $IDENTITY --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper EH.app"
 
-codesign --deep -s $IDENTITY -i $BUNDLE_ID".helper.NP" --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper NP.app"
+codesign --deep -s $IDENTITY --entitlements $CHILD_PLIST $APP_PATH"/Contents/Frameworks/nwjs Helper NP.app"
 
-codesign --deep -s $IDENTITY -i $BUNDLE_ID --entitlements $PARENT_PLIST $APP_PATH
+codesign --deep -s $IDENTITY --entitlements $PARENT_PLIST $APP_PATH
 ```
